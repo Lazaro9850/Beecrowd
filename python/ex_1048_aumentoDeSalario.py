@@ -12,7 +12,7 @@ elif salario >= 800.01 and salario <=1200.00:
 elif salario >= 1200.01 and salario <= 2000.00:
     salario_reajustado = salario * 1.07
     ajuste = '7 %'
-elif salario > 2000.01:
+else:
     salario_reajustado = salario * 1.04
     ajuste = '4 %'
 

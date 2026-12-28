@@ -10,6 +10,6 @@ public class Ex1009SalarioComBonus {
         double v = sc.nextDouble();
 
         double salarioNv = (v * 0.15) + s;
-        System.out.printf("TOTAL = %.2f%n", salarioNv);
+        System.out.printf("TOTAL = R$ %.2f%n", salarioNv);
     }    
 }

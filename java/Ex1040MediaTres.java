@@ -12,9 +12,8 @@ public class Ex1040MediaTres {
         double n4 = sc.nextDouble();
 
         double media = (n1 * 2 + n2 * 3 + n3 * 4 + n4) / 10.00;
-        double mediaTruncada = Math.floor(media * 10) / 10;
 
-        System.out.println("Media: " + mediaTruncada);
+        System.out.printf("Media: %.1f%n", media);
         if (media >= 7.0) {
             System.out.println("Aluno aprovado.");
         } else if (media < 5.0) {
