@@ -11,12 +11,12 @@ public class Ex1010CalculoSimples {
         String[] partes = lista.split(" ");
         int cod = Integer.parseInt(partes[0]);
         int qnt = Integer.parseInt(partes[1]);
-        double val = Float.parseFloat(partes[2]);
+        double val = Double.parseDouble(partes[2]);
         
         String[] partes1 = lista1.split(" ");
         int cod1 = Integer.parseInt(partes1[0]);
         int qnt1 = Integer.parseInt(partes1[1]);
-        double val1 = Float.parseFloat(partes1[2]);
+        double val1 = Double.parseDouble(partes1[2]);
         double pag = qnt * val + qnt1 * val1;
 
         System.out.printf("VALOR A PAGAR: R$ %.2f%n", pag);

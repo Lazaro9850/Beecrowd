@@ -9,9 +9,9 @@ public class Ex1012Area {
         String s = sc.nextLine();
 
         String[] lista = s.split(" ");
-        double a = Float.parseFloat(lista[0]);
-        double b = Float.parseFloat(lista[1]);
-        double c = Float.parseFloat(lista[2]);
+        double a = Double.parseDouble(lista[0]);
+        double b = Double.parseDouble(lista[1]);
+        double c = Double.parseDouble(lista[2]);
 
         double triangulo = (a * c) / 2;
         double circulo = 3.14159 * (Math.pow(c, 2));

@@ -1,0 +1,570 @@
+{
+  "1000": [
+    {
+      "entrada": "",
+      "saida": "Hello World!"
+    }
+  ],
+  "1001": [
+    {
+      "entrada": "7\n5",
+      "saida": "X = 12"
+    },
+    {
+      "entrada": "-3\n-9",
+      "saida": "X = -12"
+    }
+  ],
+  "1002": [
+    {
+      "entrada": "3.00",
+      "saida": "A=28.2743"
+    }
+  ],
+  "1003": [
+    {
+      "entrada": "12\n-5",
+      "saida": "SOMA = 7"
+    }
+  ],
+  "1004": [
+    {
+      "entrada": "6\n-7",
+      "saida": "PROD = -42"
+    },
+    {
+      "entrada": "0\n8",
+      "saida": "PROD = 0"
+    }
+  ],
+  "1005": [
+    {
+      "entrada": "6.0\n8.5",
+      "saida": "MEDIA = 7.70455"
+    }
+  ],
+  "1006": [
+    {
+      "entrada": "4.0\n5.5\n9.0",
+      "saida": "MEDIA = 7.0"
+    }
+  ],
+  "1007": [
+    {
+      "entrada": "2\n3\n4\n5",
+      "saida": "DIFERENCA = -14"
+    }
+  ],
+  "1008": [
+    {
+      "entrada": "7\n160\n12.50",
+      "saida": "NUMBER = 7\nSALARY = U$ 2000.00"
+    }
+  ],
+  "1009": [
+    {
+      "entrada": "MARIA\n1000.00\n2000.00",
+      "saida": "TOTAL = R$ 1300.00"
+    }
+  ],
+  "1010": [
+    {
+      "entrada": "10 3 4.50\n11 2 10.25",
+      "saida": "VALOR A PAGAR: R$ 34.00"
+    },
+    {
+      "entrada": "1 1000 1234.56\n2 1 0.01",
+      "saida": "VALOR A PAGAR: R$ 1234560.01"
+    }
+  ],
+  "1011": [
+    {
+      "entrada": "2",
+      "saida": "VOLUME = 33.510"
+    }
+  ],
+  "1012": [
+    {
+      "entrada": "2.0 3.0 4.0",
+      "saida": "TRIANGULO: 4.000\nCIRCULO: 50.265\nTRAPEZIO: 10.000\nQUADRADO: 9.000\nRETANGULO: 6.000"
+    }
+  ],
+  "1013": [
+    {
+      "entrada": "5 90 33",
+      "saida": "90 eh o maior"
+    },
+    {
+      "entrada": "-4 -9 -2",
+      "saida": "-2 eh o maior"
+    }
+  ],
+  "1014": [
+    {
+      "entrada": "300\n25.0",
+      "saida": "12.000 km/l"
+    }
+  ],
+  "1015": [
+    {
+      "entrada": "0.0 0.0\n3.0 4.0",
+      "saida": "5.0000"
+    }
+  ],
+  "1016": [
+    {
+      "entrada": "45",
+      "saida": "90 minutos"
+    }
+  ],
+  "1017": [
+    {
+      "entrada": "4\n90",
+      "saida": "30.000"
+    }
+  ],
+  "1018": [
+    {
+      "entrada": "388",
+      "saida": "388\n3 nota(s) de R$ 100,00\n1 nota(s) de R$ 50,00\n1 nota(s) de R$ 20,00\n1 nota(s) de R$ 10,00\n1 nota(s) de R$ 5,00\n1 nota(s) de R$ 2,00\n1 nota(s) de R$ 1,00"
+    }
+  ],
+  "1019": [
+    {
+      "entrada": "3661",
+      "saida": "1:1:1"
+    },
+    {
+      "entrada": "59",
+      "saida": "0:0:59"
+    }
+  ],
+  "1020": [
+    {
+      "entrada": "800",
+      "saida": "2 ano(s)\n2 mes(es)\n10 dia(s)"
+    }
+  ],
+  "1021": [
+    {
+      "entrada": "188.91",
+      "saida": "NOTAS:\n1 nota(s) de R$ 100.00\n1 nota(s) de R$ 50.00\n1 nota(s) de R$ 20.00\n1 nota(s) de R$ 10.00\n1 nota(s) de R$ 5.00\n1 nota(s) de R$ 2.00\nMOEDAS:\n1 moeda(s) de R$ 1.00\n1 moeda(s) de R$ 0.50\n1 moeda(s) de R$ 0.25\n1 moeda(s) de R$ 0.10\n1 moeda(s) de R$ 0.05\n1 moeda(s) de R$ 0.01"
+    },
+    {
+      "entrada": "1.00",
+      "saida": "NOTAS:\n0 nota(s) de R$ 100.00\n0 nota(s) de R$ 50.00\n0 nota(s) de R$ 20.00\n0 nota(s) de R$ 10.00\n0 nota(s) de R$ 5.00\n0 nota(s) de R$ 2.00\nMOEDAS:\n1 moeda(s) de R$ 1.00\n0 moeda(s) de R$ 0.50\n0 moeda(s) de R$ 0.25\n0 moeda(s) de R$ 0.10\n0 moeda(s) de R$ 0.05\n0 moeda(s) de R$ 0.01"
+    }
+  ],
+  "1035": [
+    {
+      "entrada": "2 5 3 9",
+      "saida": "Valores aceitos"
+    },
+    {
+      "entrada": "1 5 3 9",
+      "saida": "Valores nao aceitos"
+    }
+  ],
+  "1036": [
+    {
+      "entrada": "1.0 -5.0 6.0",
+      "saida": "R1 = 3.00000\nR2 = 2.00000"
+    },
+    {
+      "entrada": "-1.0 2.0 3.0",
+      "saida": "R1 = -1.00000\nR2 = 3.00000"
+    },
+    {
+      "entrada": "0.0 2.0 3.0",
+      "saida": "Impossivel calcular"
+    },
+    {
+      "entrada": "1.0 1.0 1.0",
+      "saida": "Impossivel calcular"
+    }
+  ],
+  "1037": [
+    {
+      "entrada": "0",
+      "saida": "Intervalo [0,25]"
+    },
+    {
+      "entrada": "25.01",
+      "saida": "Intervalo (25,50]"
+    },
+    {
+      "entrada": "75.0",
+      "saida": "Intervalo (50,75]"
+    },
+    {
+      "entrada": "100.0",
+      "saida": "Intervalo (75,100]"
+    },
+    {
+      "entrada": "-0.01",
+      "saida": "Fora de intervalo"
+    }
+  ],
+  "1038": [
+    {
+      "entrada": "1 3",
+      "saida": "Total: R$ 12.00"
+    },
+    {
+      "entrada": "5 2",
+      "saida": "Total: R$ 3.00"
+    }
+  ],
+  "1040": [
+    {
+      "entrada": "8.0 8.0 8.0 8.0",
+      "saida": "Media: 8.0\nAluno aprovado."
+    },
+    {
+      "entrada": "3.0 4.0 5.0 2.0",
+      "saida": "Media: 4.0\nAluno reprovado."
+    },
+    {
+      "entrada": "6.0 6.0 6.0 6.0\n5.0",
+      "saida": "Media: 6.0\nAluno em exame.\nNota do exame: 5.0\nAluno aprovado.\nMedia final: 5.5"
+    },
+    {
+      "entrada": "5.0 5.0 5.0 5.0\n2.0",
+      "saida": "Media: 5.0\nAluno em exame.\nNota do exame: 2.0\nAluno reprovado.\nMedia final: 3.5"
+    },
+    {
+      "entrada": "6.9 7.0 7.0 6.5\n8.0",
+      "saida": "Media: 6.9\nAluno em exame.\nNota do exame: 8.0\nAluno aprovado.\nMedia final: 7.5"
+    }
+  ],
+  "1041": [
+    {
+      "entrada": "0.0 0.0",
+      "saida": "Origem"
+    },
+    {
+      "entrada": "0.0 3.0",
+      "saida": "Eixo Y"
+    },
+    {
+      "entrada": "2.0 0.0",
+      "saida": "Eixo X"
+    },
+    {
+      "entrada": "-1.0 -1.0",
+      "saida": "Q3"
+    },
+    {
+      "entrada": "1.0 -2.5",
+      "saida": "Q4"
+    }
+  ],
+  "1042": [
+    {
+      "entrada": "9 -3 4",
+      "saida": "-3\n4\n9\n\n9\n-3\n4"
+    }
+  ],
+  "1043": [
+    {
+      "entrada": "3.0 4.0 5.0",
+      "saida": "Perimetro = 12.0"
+    },
+    {
+      "entrada": "1.5 2.0 7.5",
+      "saida": "Area = 13.1"
+    }
+  ],
+  "1044": [
+    {
+      "entrada": "4 12",
+      "saida": "Sao Multiplos"
+    },
+    {
+      "entrada": "5 7",
+      "saida": "Nao sao Multiplos"
+    }
+  ],
+  "1045": [
+    {
+      "entrada": "3.0 4.0 5.0",
+      "saida": "TRIANGULO RETANGULO"
+    },
+    {
+      "entrada": "2.0 2.0 2.0",
+      "saida": "TRIANGULO ACUTANGULO\nTRIANGULO EQUILATERO"
+    },
+    {
+      "entrada": "1.0 2.0 9.0",
+      "saida": "NAO FORMA TRIANGULO"
+    },
+    {
+      "entrada": "6.0 6.0 10.0",
+      "saida": "TRIANGULO OBTUSANGULO\nTRIANGULO ISOSCELES"
+    }
+  ],
+  "1046": [
+    {
+      "entrada": "22 3",
+      "saida": "O JOGO DUROU 5 HORA(S)"
+    },
+    {
+      "entrada": "5 5",
+      "saida": "O JOGO DUROU 24 HORA(S)"
+    },
+    {
+      "entrada": "8 12",
+      "saida": "O JOGO DUROU 4 HORA(S)"
+    }
+  ],
+  "1047": [
+    {
+      "entrada": "23 50 0 10",
+      "saida": "O JOGO DUROU 0 HORA(S) E 20 MINUTO(S)"
+    },
+    {
+      "entrada": "6 0 6 0",
+      "saida": "O JOGO DUROU 24 HORA(S) E 0 MINUTO(S)"
+    }
+  ],
+  "1048": [
+    {
+      "entrada": "400.00",
+      "saida": "Novo salario: 460.00\nReajuste ganho: 60.00\nEm percentual: 15 %"
+    },
+    {
+      "entrada": "800.00",
+      "saida": "Novo salario: 896.00\nReajuste ganho: 96.00\nEm percentual: 12 %"
+    },
+    {
+      "entrada": "2000.00",
+      "saida": "Novo salario: 2140.00\nReajuste ganho: 140.00\nEm percentual: 7 %"
+    },
+    {
+      "entrada": "2000.01",
+      "saida": "Novo salario: 2080.01\nReajuste ganho: 80.00\nEm percentual: 4 %"
+    }
+  ],
+  "1049": [
+    {
+      "entrada": "vertebrado\nave\ncarnivoro",
+      "saida": "aguia"
+    },
+    {
+      "entrada": "invertebrado\nanelideo\nonivoro",
+      "saida": "minhoca"
+    }
+  ],
+  "1050": [
+    {
+      "entrada": "31",
+      "saida": "Belo Horizonte"
+    },
+    {
+      "entrada": "99",
+      "saida": "DDD nao cadastrado"
+    }
+  ],
+  "1051": [
+    {
+      "entrada": "2000.00",
+      "saida": "Isento"
+    },
+    {
+      "entrada": "2500.00",
+      "saida": "R$ 40.00"
+    },
+    {
+      "entrada": "4500.00",
+      "saida": "R$ 350.00"
+    },
+    {
+      "entrada": "5000.00",
+      "saida": "R$ 490.00"
+    }
+  ],
+  "1052": [
+    {
+      "entrada": "1",
+      "saida": "January"
+    },
+    {
+      "entrada": "12",
+      "saida": "December"
+    }
+  ],
+  "1059": [
+    {
+      "entrada": "",
+      "saida": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30\n32\n34\n36\n38\n40\n42\n44\n46\n48\n50\n52\n54\n56\n58\n60\n62\n64\n66\n68\n70\n72\n74\n76\n78\n80\n82\n84\n86\n88\n90\n92\n94\n96\n98\n100"
+    }
+  ],
+  "1060": [
+    {
+      "entrada": "1\n-2\n0\n4.5\n-6\n7",
+      "saida": "3 valores positivos"
+    }
+  ],
+  "1061": [
+    {
+      "entrada": "Dia 1\n10 : 00 : 00\nDia 2\n09 : 59 : 58",
+      "saida": "0 dia(s)\n23 hora(s)\n59 minuto(s)\n58 segundo(s)"
+    }
+  ],
+  "1064": [
+    {
+      "entrada": "1\n-2\n3\n-4\n5\n-6",
+      "saida": "3 valores positivos\n3.0"
+    }
+  ],
+  "1065": [
+    {
+      "entrada": "1\n2\n3\n4\n6",
+      "saida": "3 valores pares"
+    }
+  ],
+  "1066": [
+    {
+      "entrada": "-2\n0\n3\n5\n-7",
+      "saida": "2 valor(es) par(es)\n3 valor(es) impar(es)\n2 valor(es) positivo(s)\n2 valor(es) negativo(s)"
+    }
+  ],
+  "1067": [
+    {
+      "entrada": "7",
+      "saida": "1\n3\n5\n7"
+    }
+  ],
+  "1070": [
+    {
+      "entrada": "8",
+      "saida": "9\n11\n13\n15\n17\n19"
+    },
+    {
+      "entrada": "9",
+      "saida": "9\n11\n13\n15\n17\n19"
+    }
+  ],
+  "1071": [
+    {
+      "entrada": "10\n3",
+      "saida": "21"
+    },
+    {
+      "entrada": "-4\n4",
+      "saida": "0"
+    }
+  ],
+  "1072": [
+    {
+      "entrada": "4\n10\n20\n21\n9",
+      "saida": "2 in\n2 out"
+    }
+  ],
+  "1114": [
+    {
+      "entrada": "1111\n2002",
+      "saida": "Senha Invalida\nAcesso Permitido"
+    }
+  ],
+  "1134": [
+    {
+      "entrada": "1\n3\n9\n1\n4",
+      "saida": "MUITO OBRIGADO\nAlcool: 2\nGasolina: 0\nDiesel: 1"
+    }
+  ],
+  "1142": [
+    {
+      "entrada": "2",
+      "saida": "1 2 3 PUM\n5 6 7 PUM"
+    }
+  ],
+  "1564": [
+    {
+      "entrada": "0\n5",
+      "saida": "vai ter copa!\nvai ter duas!"
+    }
+  ],
+  "1933": [
+    {
+      "entrada": "7 4",
+      "saida": "7"
+    },
+    {
+      "entrada": "3 3",
+      "saida": "3"
+    }
+  ],
+  "1962": [
+    {
+      "entrada": "3\n2015\n2014\n3000",
+      "saida": "1 A.C.\n1 D.C.\n986 A.C."
+    }
+  ],
+  "1963": [
+    {
+      "entrada": "100.00 80.00",
+      "saida": "20.00%"
+    }
+  ],
+  "1985": [
+    {
+      "entrada": "2\n1001 2\n1005 1",
+      "saida": "8.50"
+    }
+  ],
+  "2003": [
+    {
+      "entrada": "7:00\n8:30\n6:15",
+      "saida": "Atraso maximo: 0\nAtraso maximo: 90\nAtraso maximo: 0"
+    }
+  ],
+  "2061": [
+    {
+      "entrada": "5 3\nfechou\nfechou\nclicou",
+      "saida": "6"
+    },
+    {
+      "entrada": "5 3\nclicou\nclicou\nfechou",
+      "saida": "4"
+    }
+  ],
+  "2235": [
+    {
+      "entrada": "3 1 2",
+      "saida": "S"
+    },
+    {
+      "entrada": "4 4 9",
+      "saida": "S"
+    },
+    {
+      "entrada": "1 5 9",
+      "saida": "N"
+    }
+  ],
+  "2310": [
+    {
+      "entrada": "1\nAna\n4 5 10\n1 2 6",
+      "saida": "Pontos de Saque: 25.00 %.\nPontos de Bloqueio: 40.00 %.\nPontos de Ataque: 60.00 %."
+    }
+  ],
+  "2582": [
+    {
+      "entrada": "2\n0 0\n4 6",
+      "saida": "PROXYCITY\nWIFI ANTENNAS"
+    }
+  ],
+  "2763": [
+    {
+      "entrada": "123.456.789-09",
+      "saida": "123\n456\n789\n09"
+    }
+  ],
+  "2862": [
+    {
+      "entrada": "2\n8000\n8001",
+      "saida": "Inseto!\nMais de 8000!"
+    }
+  ]
+}

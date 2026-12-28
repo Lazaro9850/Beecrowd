@@ -6,18 +6,17 @@ print(f'Media: {media:.1f}')
 
 if media >= 7:
     print('Aluno aprovado.')
-elif 5 <= media <= 6.9:
-
+elif media >= 5:
     print('Aluno em exame.')
     exame = float(input())
     print(f'Nota do exame: {exame:.1f}')
     exame = (media + exame) / 2
 
-    if media >= 5:
+    if exame >= 5:
         print('Aluno aprovado.')
-        print(f'Media final: {exame}')
+        print(f'Media final: {exame:.1f}')
     else:
         print('Aluno reprovado.')
-        print(f'Media final: {exame}')    
+        print(f'Media final: {exame:.1f}')    
 else:
     print('Aluno reprovado.')
